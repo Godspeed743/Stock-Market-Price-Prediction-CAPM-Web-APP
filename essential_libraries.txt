@@ -1,0 +1,28 @@
+Essential Libraries for the Project:
+
+1. streamlit - For building the web app interface.
+   Command: pip install streamlit
+
+2. pandas - For data manipulation and analysis.
+   Command: pip install pandas
+
+3. yfinance - For downloading stock data from Yahoo Finance.
+   Command: pip install yfinance
+
+4. plotly - For creating interactive charts (covers plotly.graph_objects and plotly.express).
+   Command: pip install plotly
+
+5. ta - For technical analysis indicators.
+   Command: pip install ta
+
+6. pandas-ta - For additional technical analysis functions.
+   Command: pip install pandas-ta
+
+7. pandas-datareader - For fetching financial data (covers pandas_datareader.data).
+   Command: pip install pandas-datareader
+
+8. python-dateutil - For date parsing and manipulation (covers dateutil).
+   Command: pip install python-dateutil
+
+9. numpy - For numerical computations.
+   Command: pip install numpy

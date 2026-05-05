@@ -1,0 +1,26 @@
+Steps to Run the Trading App Project on Another Device
+
+1. Copy the Project Folder:
+   - Transfer the entire project folder (e.g., 'CAPM') containing all files (Trading_App.py, pages/, etc.) to the target device.
+   - Ensure the folder structure remains intact.
+
+2. Install Python:
+   - If Python is not installed, download and install Python (version 3.7 or higher) from https://www.python.org/downloads/.
+   - During installation, ensure you check the option to add Python to your PATH.
+
+3. Install Required Dependencies:
+   - Open a terminal or command prompt.
+   - Navigate to the project folder (e.g., cd CAPM).
+   - Run the following command to install all necessary packages:
+     pip install streamlit pandas yfinance pandas-datareader plotly ta numpy
+
+4. Run the Application:
+   - In the terminal, ensure you are in the project folder.
+   - Execute the command:
+     streamlit run Trading_App.py
+   - The app will start and open in your default web browser at http://localhost:8501.
+
+Notes:
+- Internet connection is required to fetch stock data using yfinance.
+- The image path in Trading_App.py is hardcoded to "C:\\CAPM\\app.png". If running on a different OS or path, update it to a relative path like "app.png" (assuming the image is in the project root).
+- If you encounter any errors, verify that all dependencies are installed correctly and that Python is accessible from the command line.
